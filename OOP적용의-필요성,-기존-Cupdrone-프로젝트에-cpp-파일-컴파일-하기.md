@@ -171,7 +171,7 @@ $(OBJECT_DIR)/$(TARGET)/%.o: %.cpp
 ```
 
 c, cpp파일에서 만들어진 object 파일(*.o)을 링크해주기 위한 구문을 수정해주었다.  
-링크시 g++컴파일러를 이용하여 링크하고, gnu툴체인 내장 라이브러리에서 링크 에러가 발생하여 --specs=nosys.specs $(OTHER_LINK_OPTIONS)을 추가해주었다.
+링크시 g++컴파일러를 이용하여 링크하고, gnu툴체인 내장 라이브러리에서 링크 에러가 발생하여 --specs=nosys.specs $(OTHER_LINK_OPTIONS)을 추가해주었다.  
 (스텍오버플로우 뒤적뒤적 하다가 찾았다. http://stackoverflow.com/questions/19419782/exit-c-text0x18-undefined-reference-to-exit-when-using-arm-none-eabi-gcc)
 
 기존
