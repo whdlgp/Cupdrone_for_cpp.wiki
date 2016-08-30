@@ -12,4 +12,5 @@ whdlgp@gmail.com
 
 Welcome to the Cupdrone_for_cpp wiki!
 
--[[OOP적용의 필요성, 기존 Cupdrone 프로젝트에 cpp 파일 컴파일 하기]]
+-[[OOP적용의 필요성, 기존 Cupdrone 프로젝트에 cpp 파일 컴파일 하기]]  
+-[[makefile 수정, 기존 Cupdrone 소스를 API처럼 사용하기]]
