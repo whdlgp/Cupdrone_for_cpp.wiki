@@ -15,3 +15,4 @@ Welcome to the Cupdrone_for_cpp wiki!
 -[[OOP적용의 필요성, 기존 Cupdrone 프로젝트에 cpp 파일 컴파일 하기]]  
 -[[makefile 수정, 기존 Cupdrone 소스를 API처럼 사용하기]]  
 -[[다시 설계한 Cupdrone 소스 구조]]  
+-[[src 폴더의 대략적 구조]]  
